@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "version": "2.0.5",
-  "notas": "Mejoras y correcciones.",
+  "build": 16,
+  "version": "2.0.7",
+  "notas": "Novedades: exportación completa del historial a PDF, múltiples facturas (fotos y PDF) y km opcionales en gastos, recordatorios personalizados por fecha o km, matrícula opcional y mejoras en el calendario y filtros.",
   "obligatoria": false
 }

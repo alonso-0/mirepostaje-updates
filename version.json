@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "version": "2.0.5",
-  "notas": "Mejoras y correcciones.",
+  "build": 17,
+  "version": "3.0.0",
+  "notas": "Novedades v3.0.0: diseño renovado, resumen más claro con gasto mensual y récord destacados, historial más limpio con menú rápido y corrección de pantalla en la exportación a PDF.",
   "obligatoria": false
 }
